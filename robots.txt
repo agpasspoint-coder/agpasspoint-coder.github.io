@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agpasspoint-coder.github.io/sitemap.xml
