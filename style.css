@@ -36,6 +36,10 @@ article.page{max-width:760px;margin:0 auto;padding:28px 20px 40px}
 .aside-buy p{margin:0 0 8px}
 .pill{display:inline-block;background:#f3e8ff;color:var(--plum);border-radius:99px;padding:2px 10px;font-size:13px;margin:2px}
 table.plan{width:100%;border-collapse:collapse;background:#fff}table.plan th,table.plan td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}table.plan th{background:#fdf2e9}
+.poll-band{background:linear-gradient(200deg,var(--plum),var(--wine));color:#fff;border-radius:14px;padding:28px}
+.poll-band h2{color:#fff;margin:.2em 0 .6em}
+.poll-frame{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:18px 0}
+.poll-frame iframe{display:block;width:100%;height:1650px;border:0}
 footer{background:#24082a;color:#e9d5e7;font-size:14px;padding:28px 0;margin-top:40px}
 footer a{color:#fde68a}
 .disclaimer{font-size:13px;color:#cdb8cc}
